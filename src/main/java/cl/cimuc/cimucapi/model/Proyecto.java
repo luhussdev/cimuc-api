@@ -15,19 +15,20 @@ public class Proyecto {
     @Column(length = 1000)
     private String descripcion;
     private String investigadorPrincipal;
-    private String estado; // Ej: "En ejecución", "Finalizado", "Postulación"
+    private String estado;
+    private String institucionFinanciadora;
 
     public Proyecto() {}
 
-    public Proyecto(String titulo, String areaTematica, String descripcion, String investigadorPrincipal, String estado) {
+    public Proyecto(String titulo, String areaTematica, String descripcion, String investigadorPrincipal, String estado, String institucionFinanciadora) {
         this.titulo = titulo;
         this.areaTematica = areaTematica;
         this.descripcion = descripcion;
         this.investigadorPrincipal = investigadorPrincipal;
         this.estado = estado;
+        this.institucionFinanciadora = institucionFinanciadora;
     }
 
-    // Getters y Setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
@@ -45,4 +46,7 @@ public class Proyecto {
 
     public String getEstado() { return estado; }
     public void setEstado(String estado) { this.estado = estado; }
+
+    public String getInstitucionFinanciadora() { return institucionFinanciadora; }
+    public void setInstitucionFinanciadora(String institucionFinanciadora) { this.institucionFinanciadora = institucionFinanciadora; }
 }

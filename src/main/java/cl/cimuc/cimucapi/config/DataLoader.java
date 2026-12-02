@@ -18,21 +18,24 @@ public class DataLoader {
                         "Construcción Industrializada",
                         "Desarrollo de sistemas estructurales híbridos en madera masiva para edificios residenciales de hasta 12 pisos en zona sísmica.",
                         "Dr. Juan José Ugarte",
-                        "En ejecución"
+                        "En ejecución",
+                        "ANID / Fondef"
                 ));
                 repository.save(new Proyecto(
                         "Actualización Normativa Sísmica NCh1198",
                         "Normativa y Estructuras",
                         "Ensayos experimentales de uniones metálicas y muros de corte en madera estructural para actualización del código sísmico chileno.",
                         "Dra. Paula Martínez",
-                        "En ejecución"
+                        "En ejecución",
+                        "Minvu / Ditec"
                 ));
                 repository.save(new Proyecto(
                         "Desempeño Térmico y Acústico de Envolventes de Madera",
                         "Sustentabilidad y Energía",
                         "Evaluación higrotérmica de paneles prefabricados de madera de pino radiata para vivienda social sustentable.",
                         "Ing. Carlos Rozas",
-                        "Finalizado"
+                        "Finalizado",
+                        "CORFO Innova"
                 ));
             }
         };

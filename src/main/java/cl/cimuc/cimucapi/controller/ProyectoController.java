@@ -45,6 +45,7 @@ public class ProyectoController {
             existente.setDescripcion(datos.getDescripcion());
             existente.setInvestigadorPrincipal(datos.getInvestigadorPrincipal());
             existente.setEstado(datos.getEstado());
+            existente.setInstitucionFinanciadora(datos.getInstitucionFinanciadora());
             return ResponseEntity.ok(repository.save(existente));
         }).orElse(ResponseEntity.notFound().build());
     }
